@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aryan Verma — AI/ML, data and software</title>
+<meta name="description" content="Aryan Verma, Integrated B.Tech + M.Tech Computer Science (AI) student at VIT Bhopal. AI/ML internship at IIT Indore and five working projects, with live links, source and real screenshots.">
+<meta property="og:title" content="Aryan Verma — AI/ML, data and software">
+<meta property="og:description" content="Integrated B.Tech + M.Tech Computer Science (AI) at VIT Bhopal. IIT Indore internship. Five working projects with live links and source.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://aryan3verma31.github.io/">
+<meta property="og:image" content="https://aryan3verma31.github.io/acadnova.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f766e'/%3E%3Ctext x='32' y='43' font-family='system-ui,sans-serif' font-size='30' font-weight='600' fill='%23fff' text-anchor='middle'%3EAV%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#0f172a;
+    --muted:#4b5563;
+    --line:#e5e7eb;
+    --bg:#f6f7f9;
+    --card:#ffffff;
+    --accent:#0f766e;
+    --accent-ink:#0b5d56;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent-ink);text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+  .wrap{max-width:960px;margin:0 auto;padding:0 22px}
+
+  header.top{padding:56px 0 8px}
+  .eyebrow{
+    font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent-ink);font-weight:650;margin:0 0 10px
+  }
+  h1{font-size:clamp(34px,6vw,46px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px}
+  .lede{font-size:18px;color:var(--muted);max-width:62ch;margin:0 0 22px}
+  .lede strong{color:var(--ink);font-weight:600}
+
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+  .links a{
+    display:inline-flex;align-items:center;gap:7px;
+    padding:9px 15px;border:1px solid var(--line);border-radius:999px;
+    background:var(--card);font-size:15px;font-weight:550;color:var(--ink);
+    transition:border-color .15s ease, transform .15s ease;
+  }
+  .links a:hover{border-color:#c7cdd6;text-decoration:none;transform:translateY(-1px)}
+  .links svg{width:15px;height:15px;fill:currentColor;opacity:.75;flex:none}
+
+  nav.jump{margin:26px 0 0;padding:0}
+  nav.jump ul{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0;padding:0 0 12px;list-style:none;font-size:14.5px}
+  nav.jump a{color:#475569;font-weight:550}
+  nav.jump a:hover{color:var(--accent-ink)}
+
+  main{padding-bottom:24px}
+
+  section.sec{padding-top:38px;border-top:1px solid var(--line);margin-top:38px;scroll-margin-top:20px}
+  section.sec:first-of-type{margin-top:34px}
+  .sec > h2{
+    font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;
+    color:#6b7280;font-weight:650;margin:0 0 20px;
+  }
+
+  .entry{margin:0 0 26px}
+  .entry:last-child{margin-bottom:0}
+  .entry-head{display:flex;justify-content:space-between;align-items:baseline;gap:6px 18px;flex-wrap:wrap}
+  .entry h3{font-size:19px;letter-spacing:-.01em;margin:0;line-height:1.35}
+  .entry .when{color:#6b7280;font-size:14.5px;white-space:nowrap;margin:0}
+  .entry .org{color:var(--muted);font-size:16px;margin:2px 0 0}
+  .entry ul{margin:10px 0 0;padding-left:20px;color:#374151}
+  .entry li{margin:0 0 6px}
+  .entry li:last-child{margin-bottom:0}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;margin:0 0 30px;
+    box-shadow:0 1px 2px rgba(15,23,42,.04);
+  }
+  .card:last-child{margin-bottom:0}
+  .shot{
+    display:block;border-bottom:1px solid var(--line);background:#e9edf1;
+    aspect-ratio:1200/750;
+  }
+  .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
+  .card-body{padding:24px 26px 26px}
+  .card h3{font-size:24px;letter-spacing:-.01em;margin:0 0 4px;line-height:1.25}
+  .tagline{color:var(--muted);margin:0 0 16px;font-size:16.5px}
+  .card ul{margin:0 0 18px;padding-left:20px;color:#374151}
+  .card li{margin:0 0 7px}
+  .card li:last-child{margin-bottom:0}
+
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+  .card .chips{margin:0 0 18px}
+  .chips li{
+    font-size:13px;font-weight:550;color:#334155;background:#f1f5f9;
+    border:1px solid #e2e8f0;border-radius:6px;padding:3px 9px;
+  }
+
+  .cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:10px 17px;border-radius:9px;font-size:15px;font-weight:600;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+    transition:border-color .15s ease, background .15s ease;
+  }
+  .btn:hover{text-decoration:none;border-color:#c7cdd6;background:#fafbfc}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.primary:hover{background:var(--accent-ink);border-color:var(--accent-ink)}
+  .note{font-size:14.5px;color:#6b7280;margin:14px 0 0}
+
+  .skillrow{display:grid;grid-template-columns:216px 1fr;gap:10px 20px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+  .skillrow:first-of-type{padding-top:0}
+  .skillrow:last-of-type{border-bottom:0;padding-bottom:0}
+  .skillname{font-size:14.5px;font-weight:600;margin:3px 0 0;color:var(--ink);letter-spacing:.01em}
+
+  ul.certs{list-style:none;margin:0;padding:0}
+  ul.certs li{
+    background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);
+    border-radius:10px;padding:16px 18px;margin:0 0 12px;
+    display:grid;grid-template-columns:196px 1fr;gap:18px;align-items:center;
+  }
+  ul.certs li:last-child{margin-bottom:0}
+  .certthumb{display:block;line-height:0}
+  .certthumb img{
+    display:block;width:100%;height:auto;border:1px solid var(--line);
+    border-radius:7px;background:#fff;
+  }
+  .certname{margin:0;font-size:16.5px;font-weight:600;line-height:1.35}
+  .certmeta{margin:4px 0 0;font-size:14.5px;color:#6b7280}
+  .certid{margin:2px 0 0;font-size:13.5px;color:#8a94a3;font-variant-numeric:tabular-nums}
+
+  .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .contact p{margin:0 0 18px;color:var(--muted);max-width:64ch}
+  .contact .cta{margin:0}
+
+  footer{
+    border-top:1px solid var(--line);margin-top:44px;padding:26px 0 60px;
+    color:#6b7280;font-size:14.5px
+  }
+  footer p{margin:0 0 10px}
+  footer a{font-weight:550}
+
+  @media (max-width:640px){
+    header.top{padding:38px 0 6px}
+    .lede{font-size:17px}
+    nav.jump ul{gap:6px 16px;font-size:14px}
+    .card-body{padding:20px}
+    .card h3{font-size:21px}
+    body{font-size:16px}
+    .skillrow{grid-template-columns:1fr;gap:8px}
+    .skillname{margin:0}
+    .contact{padding:20px}
+    .entry .when{white-space:normal}
+    ul.certs li{grid-template-columns:1fr;gap:14px;padding:16px}
+    .certthumb{max-width:280px}
+  }
+</style>
+</head>
+<body>
+
+<header class="top" id="about">
+  <div class="wrap">
+    <p class="eyebrow">AI/ML · Data · Software</p>
+    <h1>Aryan Verma</h1>
+    <p class="lede">
+      <strong>I am an Integrated B.Tech + M.Tech Computer Science (AI) student at VIT Bhopal, graduating in October 2027.</strong>
+      I build working tools end to end, from the Python or FastAPI service behind them to the interface in front,
+      and I am looking for AI/ML, data or software roles and internships in India or remote.
+      Every project below is real: the screenshots are of the app actually running and the links go to the live site or the source.
+    </p>
+    <ul class="links">
+      <li>
+        <a href="https://github.com/aryan3verma31" rel="me noopener">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          GitHub
+        </a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/in/aryan-verma-221332285" rel="me noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.76-2.05C21.2 8.65 22 10.6 22 13.6V21h-4v-6.6c0-1.57-.03-3.6-2.2-3.6-2.2 0-2.53 1.72-2.53 3.49V21h-4V9Z"/></svg>
+          LinkedIn
+        </a>
+      </li>
+      <li>
+        <a href="mailto:aryan.verma.0062@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13A2.5 2.5 0 0 1 19.5 21h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.2.3 7.8 5.6 7.8-5.6H4.2Z"/></svg>
+          Email
+        </a>
+      </li>
+      <li>
+        <a href="Aryan_Verma_CV.pdf" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3 1.4 1.4L12 17.4l-5.7-5.7 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1ZM4 19h16v2H4v-2Z"/></svg>
+          Resume (PDF)
+        </a>
+      </li>
+    </ul>
+
+    <nav class="jump" aria-label="Sections">
+      <ul>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="sec" id="education">
+    <h2>Education</h2>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3>Vellore Institute of Technology, Bhopal</h3>
+        <p class="when">2022 – October 2027 (expected)</p>
+      </div>
+      <p class="org">Integrated B.Tech + M.Tech, Computer Science — specialization in Artificial Intelligence</p>
+      <ul>
+        <li>CGPA 7.56 / 10.</li>
+        <li>Coursework in machine learning, data structures, databases and software engineering; final-year integrated project still to come.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3>Class XII</h3>
+        <p class="when">2022</p>
+      </div>
+      <p class="org">76.40%</p>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3>Class X</h3>
+        <p class="when">2020</p>
+      </div>
+      <p class="org">79.25% (317 / 400)</p>
+    </article>
+  </section>
+
+  <section class="sec" id="experience">
+    <h2>Experience</h2>
+
+    <article class="entry">
+      <div class="entry-head">
+        <h3>AI/ML Intern — IIT Indore</h3>
+        <p class="when">June 2026 – August 2026</p>
+      </div>
+      <p class="org">Materials experiment monitoring and analysis, for a materials-research setup</p>
+      <ul>
+        <li>Built XRD-MAT, an X-ray diffraction analysis tool: a Python and FastAPI engine for SNIP background subtraction, peak detection with FWHM, d-spacing by Bragg's law, crystallite size by the Scherrer equation and phase identification against 10 reference lattices, with a React interface for upload, plotting and report export.</li>
+        <li>Built a second application that monitors, records and analyses a running materials experiment: applied voltage, actual voltage, current, and the temperature of a rod inserted into a liquid-nitrogen environment at about −200 °C.</li>
+        <li>Added the analysis and charting that compare temperature changes against the electrical readings, so the correlations between them can be read off a plot instead of a log.</li>
+      </ul>
+      <ul class="chips">
+        <li>Python</li><li>FastAPI</li><li>React</li><li>Data analysis</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="sec" id="projects">
+    <h2>Projects</h2>
+
+    <article class="card">
+      <a class="shot" href="https://symphonious-parfait-06ede1.netlify.app/" aria-label="Open the AcadNova live app">
+        <img src="acadnova.jpg" width="1200" height="750" alt="AcadNova running in a browser: a filter bar for country, degree and domain above a table of ranked universities with a VERIFIED label on each row." loading="eager">
+      </a>
+      <div class="card-body">
+        <h3>AcadNova</h3>
+        <p class="tagline">A live web app for browsing university rankings and messaging professors.</p>
+        <ul>
+          <li>Browses a ranking dataset of 421 rank slots, each row labelled with its source: 316 source-verified records and 105 marked as pending, so no university is invented to fill a gap.</li>
+          <li>Filter by country, degree and academic domain, then open a professor profile and message them.</li>
+          <li>Accounts and messages are real, handled by Supabase (hosted Postgres and auth) called straight from the browser. The whole front end is one static HTML file with no build step, deployed on Netlify.</li>
+        </ul>
+        <ul class="chips">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li><li>Netlify</li>
+        </ul>
+        <div class="cta">
+          <a class="btn primary" href="https://symphonious-parfait-06ede1.netlify.app/">Open the live app</a>
+          <a class="btn" href="https://github.com/aryan3verma31/Acadnova-">Source on GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="shot" href="https://github.com/aryan3verma31/XRD-MAT" aria-label="Open the XRD-MAT source on GitHub">
+        <img src="xrd-mat.jpg" width="1200" height="750" alt="XRD-MAT running locally: a dark interface showing a diffraction pattern with a fitted background, detected peaks marked on the trace, a table of 37 peaks with d-spacing, FWHM and crystallite size, and a phase-identification panel." loading="lazy">
+      </a>
+      <div class="card-body">
+        <h3>XRD-MAT</h3>
+        <p class="tagline">X-ray diffraction pattern analysis: from a raw two-column scan to phases and crystallite size.</p>
+        <ul>
+          <li>Upload a two-column 2&theta;/intensity file, or load a demo pattern generated from real crystal-structure reflections.</li>
+          <li>A Python engine does SNIP background subtraction, peak detection with FWHM, d-spacing by Bragg's law, crystallite size by the Scherrer equation, and phase identification against 10 reference lattices with a confidence score. The screenshot is the demo quartz pattern: 37 peaks, quartz matched at 94.3%.</li>
+          <li>Its limits are stated in the app and the report: phase ID is a simplified indexing model over a small reference set, not a full ICDD/PDF database search.</li>
+        </ul>
+        <ul class="chips">
+          <li>Python</li><li>FastAPI</li><li>React</li><li>Vite</li><li>Recharts</li>
+        </ul>
+        <div class="cta">
+          <a class="btn primary" href="https://github.com/aryan3verma31/XRD-MAT">Source on GitHub</a>
+        </div>
+        <p class="note">Built during the IIT Indore internship. No hosted demo: the backend runs locally (FastAPI on port 8000, Vite on 5173). The README has the two commands.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="shot" href="https://aryan3verma31.github.io/filesure-company-search/" aria-label="Open the FileSure company search live page">
+        <img src="filesure.jpg" width="1200" height="750" alt="FileSure company search running in a browser: the query textiles in the search box, 64 companies found, and result rows showing company name, company number, state, incorporation date and paid-up capital." loading="lazy">
+      </a>
+      <div class="card-body">
+        <h3>FileSure company search</h3>
+        <p class="tagline">Typo-tolerant search over a 600-company register.</p>
+        <ul>
+          <li>Finds a company by registered name, former name or company number, and still finds it when the spelling is off: each query word is scored against its closest word in the record with Levenshtein distance, and the weakest word has to be close too.</li>
+          <li>Every row shows enough to tell near-twins apart (former name, company number, state, status, incorporation date, paid-up capital), with filters by state and status and the search kept in the URL so a result set can be shared.</li>
+          <li>Built as the take-home project for FileSure on the 600-company register supplied with the brief. Static HTML, CSS and JavaScript with no build step or dependencies.</li>
+        </ul>
+        <ul class="chips">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li>
+        </ul>
+        <div class="cta">
+          <a class="btn primary" href="https://aryan3verma31.github.io/filesure-company-search/">Open the live page</a>
+          <a class="btn" href="https://github.com/aryan3verma31/filesure-company-search">Source on GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-body">
+        <h3>Knowledge Village Assistant</h3>
+        <p class="tagline">A retrieval-augmented assistant that answers questions about Indian rural development schemes from the documents themselves, and cites the passage it used.</p>
+        <ul>
+          <li>Ask what MGNREGA guarantees, who qualifies for PM-KISAN, what PMFBY covers or what a district collectorate does, and it answers from eight public Indian government scheme documents rather than from the model's memory.</li>
+          <li>The pipeline cleans each document, splits it into 1,000-character chunks with a 150-character overlap, embeds them with sentence-transformers all-MiniLM-L6-v2 and keeps them in a local FAISS index. A question retrieves the four closest chunks, and any chunk too far off is dropped so an unrelated question does not drag in the wrong passage.</li>
+          <li>A small local model, Qwen2.5-0.5B-Instruct, writes two or three sentences using only those chunks, and every answer carries its sources: file name, chunk number and distance. It runs entirely on the machine with no API key and no paid service.</li>
+        </ul>
+        <ul class="chips">
+          <li>Python</li><li>LangChain</li><li>FAISS</li><li>sentence-transformers</li><li>Qwen</li>
+        </ul>
+        <div class="cta">
+          <a class="btn primary" href="https://github.com/aryan3verma31/knowledge-village-assistant">Source on GitHub</a>
+        </div>
+        <p class="note">No hosted demo: it runs as a terminal chat loop, and the repo has the setup steps and the corpus.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-body">
+        <h3>Multi-Agent AI Infrastructure</h3>
+        <p class="tagline">Agents that deploy, watch and tune machine-learning models with less manual work in the loop.</p>
+        <ul>
+          <li>Separate agents handle model deployment, performance monitoring, system analysis and optimization, coordinated by an LLM-based decision layer.</li>
+          <li>Evaluation runs as an automated workflow that flags where a model can be improved, instead of a person checking dashboards by hand.</li>
+          <li>Built as a modular architecture so models, monitoring and optimization can be added or swapped one at a time.</li>
+        </ul>
+        <ul class="chips">
+          <li>Python</li><li>LLM agents</li><li>MLOps</li><li>Automation</li>
+        </ul>
+        <p class="note">An academic project, not deployed, so there is no live link. It is described here from the same notes the resume uses.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="sec" id="skills">
+    <h2>Skills</h2>
+
+    <div class="skillrow">
+      <p class="skillname">Programming Languages</p>
+      <ul class="chips">
+        <li>Python</li><li>SQL</li><li>MySQL</li><li>Object-Oriented Programming</li>
+      </ul>
+    </div>
+
+    <div class="skillrow">
+      <p class="skillname">Libraries &amp; Technologies</p>
+      <ul class="chips">
+        <li>Pandas</li><li>NumPy</li><li>OpenCV</li><li>APIs</li><li>FastAPI</li><li>React</li><li>LangChain</li>
+      </ul>
+    </div>
+
+    <div class="skillrow">
+      <p class="skillname">Soft Skills</p>
+      <ul class="chips">
+        <li>Team Leadership</li><li>Community Building</li><li>Technical Writing</li>
+      </ul>
+    </div>
+
+    <div class="skillrow">
+      <p class="skillname">Languages</p>
+      <ul class="chips">
+        <li>Hindi</li><li>English</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="certifications">
+    <h2>Certifications</h2>
+    <ul class="certs">
+      <li>
+        <a class="certthumb" href="cert-intellipaat-aws.jpg" target="_blank" rel="noopener" aria-label="Open the full certificate image">
+          <img src="cert-intellipaat-aws.jpg" width="900" height="689" loading="lazy" alt="Intellipaat certificate of completion for the Free AWS Certification Course, presented to Aryan Verma, issued 20 September 2025, certificate ID 31679-1654-287041.">
+        </a>
+        <div>
+          <p class="certname">Certificate of Completion — Free AWS Certification Course</p>
+          <p class="certmeta">Intellipaat · 20 September 2025</p>
+          <p class="certid">Certificate ID 31679-1654-287041</p>
+        </div>
+      </li>
+      <!-- To add another certificate, copy this whole <li> and change the image,
+           the name, the issuer and date, and the certificate ID if there is one.
+      <li>
+        <a class="certthumb" href="cert-file.jpg" target="_blank" rel="noopener" aria-label="Open the full certificate image">
+          <img src="cert-file.jpg" width="900" height="689" loading="lazy" alt="">
+        </a>
+        <div>
+          <p class="certname">Certificate of Completion — Course name</p>
+          <p class="certmeta">Issuer · Month Year</p>
+          <p class="certid">Certificate ID …</p>
+        </div>
+      </li>
+      -->
+    </ul>
+  </section>
+
+  <section class="sec" id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>
+        Open to AI/ML, data and software roles and internships, on-site in India or remote.
+        The fastest way to reach me is email; my resume is a single PDF below.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:aryan.verma.0062@gmail.com">aryan.verma.0062@gmail.com</a>
+        <a class="btn" href="Aryan_Verma_CV.pdf" download>Download resume (PDF)</a>
+      </div>
+      <p class="note">
+        Phone: <a href="tel:+918815851341">+91 88158 51341</a> ·
+        <a href="https://github.com/aryan3verma31">GitHub</a> ·
+        <a href="https://www.linkedin.com/in/aryan-verma-221332285">LinkedIn</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Every screenshot on this page was taken from the project actually running. Links go to the live app or the source repository.</p>
+    <p>Plain HTML and CSS on GitHub Pages. No trackers, no analytics.</p>
+  </div>
+</footer>
+
+</body>
+</html>
